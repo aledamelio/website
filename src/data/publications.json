@@ -11,6 +11,17 @@
     "type": "book-chapter"
   },
   {
+    "title": "AI-generated instructors reduce perceived teaching quality without impairing immediate learning",
+    "authors": "Alessandro D’Amelio, Raffaella Lanzarotti, Maurizio Mauri, Andrea Gaggioli",
+    "venue": "Computers in Human Behavior Reports",
+    "year": 2026,
+    "doi": "10.1016/j.chbr.2026.101457",
+    "url": "https://doi.org/10.1016/j.chbr.2026.101457",
+    "pdf": null,
+    "citations": 0,
+    "type": "journal-article"
+  },
+  {
     "title": "EEG-Based Mental Stress Detection: A Comparative and Explainable Study Across Tasks and Subjects",
     "authors": "Francesco Agnelli, Giorgio Blandano, Jacopo Burger, Alessandro D’Amelio, Giuseppe Facchi, Omar Ghezzi, Raffaella Lanzarotti, Lia Schmid",
     "venue": "Lecture Notes in Computer Science",
@@ -73,7 +84,7 @@
     "doi": "10.1007/978-3-032-10192-1_49",
     "url": "https://doi.org/10.1007/978-3-032-10192-1_49",
     "pdf": null,
-    "citations": 0,
+    "citations": 1,
     "type": "book-chapter"
   },
   {
@@ -84,7 +95,7 @@
     "doi": "10.1109/IJCNN64981.2025.11228047",
     "url": "https://www.scopus.com/inward/record.url?eid=2-s2.0-105023980201&partnerID=MN8TOARS",
     "pdf": null,
-    "citations": 4,
+    "citations": 5,
     "type": "proceedings-article"
   },
   {
@@ -95,7 +106,7 @@
     "doi": "10.1016/j.bspc.2024.107158",
     "url": "https://doi.org/10.1016/j.bspc.2024.107158",
     "pdf": null,
-    "citations": 13,
+    "citations": 15,
     "type": "journal-article"
   },
   {
@@ -106,7 +117,7 @@
     "doi": "10.1016/j.patrec.2025.04.028",
     "url": "https://doi.org/10.1016/j.patrec.2025.04.028",
     "pdf": null,
-    "citations": 11,
+    "citations": 13,
     "type": "journal-article"
   },
   {
@@ -117,7 +128,7 @@
     "doi": "10.48550/arXiv.2507.23021",
     "url": "https://www.scopus.com/inward/record.url?eid=2-s2.0-105017901641&partnerID=MN8TOARS",
     "pdf": null,
-    "citations": 8,
+    "citations": 18,
     "type": "other"
   },
   {
@@ -128,7 +139,7 @@
     "doi": "10.1080/10447318.2025.2561185",
     "url": "https://doi.org/10.1080/10447318.2025.2561185",
     "pdf": null,
-    "citations": 11,
+    "citations": 17,
     "type": "journal-article"
   },
   {
@@ -139,7 +150,7 @@
     "doi": "10.48550/arXiv.2506.16168",
     "url": "https://www.scopus.com/inward/record.url?eid=2-s2.0-105009936970&partnerID=MN8TOARS",
     "pdf": null,
-    "citations": 11,
+    "citations": 17,
     "type": "other"
   },
   {
@@ -150,7 +161,7 @@
     "doi": "10.1145/3771763",
     "url": "https://doi.org/10.1145/3771763",
     "pdf": "https://dl.acm.org/doi/pdf/10.1145/3771763",
-    "citations": 7,
+    "citations": 9,
     "type": "journal-article"
   },
   {
@@ -172,7 +183,7 @@
     "doi": "10.1109/WACV61041.2025.00851",
     "url": "https://www.scopus.com/inward/record.url?eid=2-s2.0-105003630320&partnerID=MN8TOARS",
     "pdf": null,
-    "citations": 9,
+    "citations": 14,
     "type": "proceedings-article"
   },
   {
@@ -183,7 +194,7 @@
     "doi": "10.1007/978-3-031-91575-8_13",
     "url": "https://doi.org/10.1007/978-3-031-91575-8_13",
     "pdf": null,
-    "citations": 1,
+    "citations": 2,
     "type": "book-chapter"
   },
   {
@@ -194,7 +205,7 @@
     "doi": "10.1007/978-3-031-73013-9_13",
     "url": "https://doi.org/10.1007/978-3-031-73013-9_13",
     "pdf": null,
-    "citations": 9,
+    "citations": 12,
     "type": "book-chapter"
   },
   {
@@ -238,7 +249,7 @@
     "doi": "10.48550/arXiv.2410.23409",
     "url": "https://www.scopus.com/inward/record.url?eid=2-s2.0-85210501758&partnerID=MN8TOARS",
     "pdf": null,
-    "citations": 9,
+    "citations": 14,
     "type": "other"
   },
   {
@@ -260,7 +271,7 @@
     "doi": "10.48550/arXiv.2402.18673",
     "url": "https://www.scopus.com/inward/record.url?eid=2-s2.0-85194013356&partnerID=MN8TOARS",
     "pdf": "https://www.ijcai.org/proceedings/2024/0882.pdf",
-    "citations": 20,
+    "citations": 30,
     "type": "other"
   },
   {
@@ -271,7 +282,7 @@
     "doi": "10.3390/s23073387",
     "url": "https://www.scopus.com/inward/record.url?eid=2-s2.0-85152311353&partnerID=MN8TOARS",
     "pdf": "https://www.mdpi.com/1424-8220/23/7/3387/pdf?version=1679563612",
-    "citations": 24,
+    "citations": 26,
     "type": "journal-article"
   },
   {
@@ -293,7 +304,7 @@
     "doi": "10.1007/978-3-031-43153-1_20",
     "url": "https://www.scopus.com/inward/record.url?eid=2-s2.0-85173583929&partnerID=MN8TOARS",
     "pdf": null,
-    "citations": 8,
+    "citations": 13,
     "type": "book-chapter"
   },
   {
@@ -304,7 +315,7 @@
     "doi": "10.3390/s23031262",
     "url": "https://www.scopus.com/inward/record.url?eid=2-s2.0-85147845451&partnerID=MN8TOARS",
     "pdf": "https://www.mdpi.com/1424-8220/23/3/1262/pdf?version=1675389294",
-    "citations": 14,
+    "citations": 15,
     "type": "journal-article"
   },
   {
@@ -315,7 +326,7 @@
     "doi": "10.1145/3477314.3507094",
     "url": "https://www.scopus.com/inward/record.url?eid=2-s2.0-85130403225&partnerID=MN8TOARS",
     "pdf": null,
-    "citations": 21,
+    "citations": 25,
     "type": "proceedings-article"
   },
   {
@@ -326,7 +337,7 @@
     "doi": "10.1007/978-3-031-06430-2_16",
     "url": "https://www.scopus.com/inward/record.url?eid=2-s2.0-85130970317&partnerID=MN8TOARS",
     "pdf": null,
-    "citations": 21,
+    "citations": 28,
     "type": "book-chapter"
   },
   {
@@ -337,7 +348,7 @@
     "doi": "10.1007/978-3-031-06430-2_61",
     "url": "https://www.scopus.com/inward/record.url?eid=2-s2.0-85130867070&partnerID=MN8TOARS",
     "pdf": null,
-    "citations": 0,
+    "citations": 2,
     "type": "book-chapter"
   },
   {
@@ -348,7 +359,7 @@
     "doi": "10.7717/peerj-cs.929",
     "url": "https://www.scopus.com/inward/record.url?eid=2-s2.0-85130064496&partnerID=MN8TOARS",
     "pdf": null,
-    "citations": 84,
+    "citations": 93,
     "type": "journal-article"
   },
   {
@@ -359,7 +370,7 @@
     "doi": "10.1109/ICPR48806.2021.9412186",
     "url": "https://www.scopus.com/inward/record.url?eid=2-s2.0-85110485595&partnerID=MN8TOARS",
     "pdf": null,
-    "citations": 11,
+    "citations": 15,
     "type": "proceedings-article"
   },
   {
@@ -370,7 +381,7 @@
     "doi": "10.3389/fnbot.2021.639999",
     "url": "https://www.scopus.com/inward/record.url?eid=2-s2.0-85104060295&partnerID=MN8TOARS",
     "pdf": "https://www.frontiersin.org/articles/10.3389/fnbot.2021.639999/pdf",
-    "citations": 8,
+    "citations": 9,
     "type": "journal-article"
   },
   {
@@ -381,7 +392,7 @@
     "doi": "10.1109/ACCESS.2020.3040936",
     "url": "https://www.scopus.com/inward/record.url?eid=2-s2.0-85097850588&partnerID=MN8TOARS",
     "pdf": "https://ieeexplore.ieee.org/ielx7/6287639/6514899/09272290.pdf",
-    "citations": 111,
+    "citations": 125,
     "type": "journal-article"
   },
   {
@@ -392,7 +403,7 @@
     "doi": "10.1007/978-3-030-54994-7_15",
     "url": "https://www.scopus.com/inward/record.url?eid=2-s2.0-85089722040&partnerID=MN8TOARS",
     "pdf": null,
-    "citations": 30,
+    "citations": 36,
     "type": "book-chapter"
   },
   {
@@ -403,7 +414,7 @@
     "doi": "10.1007/978-3-030-54994-7_12",
     "url": "https://www.scopus.com/inward/record.url?eid=2-s2.0-85089715098&partnerID=MN8TOARS",
     "pdf": null,
-    "citations": 5,
+    "citations": 7,
     "type": "book-chapter"
   },
   {
@@ -414,7 +425,7 @@
     "doi": "10.1007/978-3-030-54994-7_10",
     "url": "https://www.scopus.com/inward/record.url?eid=2-s2.0-85089718638&partnerID=MN8TOARS",
     "pdf": null,
-    "citations": 16,
+    "citations": 22,
     "type": "book-chapter"
   },
   {
@@ -425,7 +436,7 @@
     "doi": "10.3390/app10114002",
     "url": "https://doi.org/10.3390/app10114002",
     "pdf": "https://www.mdpi.com/2076-3417/10/11/4002/pdf?version=1591702481",
-    "citations": 32,
+    "citations": 34,
     "type": "journal-article"
   },
   {
@@ -436,7 +447,7 @@
     "doi": "10.1109/ACCESS.2020.3021211",
     "url": "https://www.scopus.com/inward/record.url?eid=2-s2.0-85091272689&partnerID=MN8TOARS",
     "pdf": "https://ieeexplore.ieee.org/ielx7/6287639/8948470/09184838.pdf",
-    "citations": 18,
+    "citations": 19,
     "type": "journal-article"
   },
   {
@@ -447,7 +458,7 @@
     "doi": "10.1007/978-3-030-11012-3_27",
     "url": "https://doi.org/10.1007/978-3-030-11012-3_27",
     "pdf": null,
-    "citations": 11,
+    "citations": 12,
     "type": "book-chapter"
   },
   {
@@ -458,7 +469,7 @@
     "doi": "10.1007/978-3-030-34110-7_20",
     "url": "https://doi.org/10.1007/978-3-030-34110-7_20",
     "pdf": null,
-    "citations": 22,
+    "citations": 25,
     "type": "book-chapter"
   },
   {
@@ -469,7 +480,7 @@
     "doi": "10.1007/978-3-030-30645-8_4",
     "url": "https://doi.org/10.1007/978-3-030-30645-8_4",
     "pdf": null,
-    "citations": 12,
+    "citations": 18,
     "type": "book-chapter"
   },
   {
@@ -513,7 +524,7 @@
     "doi": "10.1109/TCDS.2017.2788820",
     "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85040048068&partnerID=MN8TOARS",
     "pdf": null,
-    "citations": 17,
+    "citations": 18,
     "type": "journal-article"
   },
   {
@@ -524,7 +535,7 @@
     "doi": "10.1007/978-3-030-04771-9_14",
     "url": "https://doi.org/10.1007/978-3-030-04771-9_14",
     "pdf": null,
-    "citations": 11,
+    "citations": 12,
     "type": "book-chapter"
   },
   {
@@ -535,7 +546,7 @@
     "doi": "10.1007/978-3-030-01449-0_25",
     "url": "https://www.scopus.com/inward/record.url?eid=2-s2.0-85054873030&partnerID=MN8TOARS",
     "pdf": null,
-    "citations": 17,
+    "citations": 16,
     "type": "book-chapter"
   },
   {
@@ -557,7 +568,7 @@
     "doi": "10.1007/978-3-319-70742-6_18",
     "url": "https://www.scopus.com/inward/record.url?eid=2-s2.0-85041094143&partnerID=MN8TOARS",
     "pdf": null,
-    "citations": 4,
+    "citations": 5,
     "type": "book-chapter"
   }
 ]
