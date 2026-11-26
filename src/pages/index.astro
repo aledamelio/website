@@ -12,7 +12,7 @@ const selectedBold = (selected as any[]).map(p => ({
 }));
 
 const news = (await getCollection('news')).sort((a,b) => b.data.date.valueOf() - a.data.date.valueOf());
-const latestNews = news.slice(0, 4);
+const latestNews = news.slice(0, 5);
 const ord = (n: number) => {
   const s = ['th', 'st', 'nd', 'rd'];
   const v = n % 100;
@@ -34,8 +34,9 @@ const fmt = (d: Date) => `${d.getDate()}${ord(d.getDate())} ${MONTHS[d.getMonth(
         </div>
         <p class="muted" style="margin:12px 0 0;font-size:1.02rem">Dipartimento di Informatica “Giovanni Degli Antoni” — Università degli Studi di Milano. Member of <a href="http://phuselab.di.unimi.it" target="_blank" rel="noopener">PHuSe Lab</a>.</p>
         <div class="prose" style="margin-top:16px">
-          <p>I'm currently a Tenure Track Assistant Professor at the Computer Science department of Università degli Studi di Milano. Member of the PHuSe Lab.</p>
-          <p>Ph.D in Computer Science (2021), University of Milan. Research interests: computational modelling of visual attention, remote physiological sensing, affective computing, probabilistic Bayesian models and machine learning.</p>
+          <p>I am a tenure-track researcher in the Department of Computer Science at the University of Milan and a member of the PHuSe Lab. I received my PhD in Computer Science in 2021.</p>
+
+          <p>My research lies at the intersection of artificial intelligence, computer vision, cognitive science and perception, bringing together computational models of human behaviour and methods for observing it through visual and physiological signals. I build computational models of how people explore visual environments, allocate attention and gather information to support their goals, combining machine learning, probabilistic modelling, causality and cognitively inspired approaches. I am also interested in the study of human perception and in behavioural and physiological sensing to understand human cognitive and affective states and support applications in affective computing, non-invasive health monitoring and human–computer interaction.</p>
           <p>Projects: <a href="https://github.com/phuselab" target="_blank" rel="noopener">github.com/phuselab</a></p>
         </div>
         <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:20px">
