@@ -106,7 +106,7 @@
     "doi": "10.1016/j.bspc.2024.107158",
     "url": "https://doi.org/10.1016/j.bspc.2024.107158",
     "pdf": null,
-    "citations": 15,
+    "citations": 17,
     "type": "journal-article"
   },
   {
@@ -128,7 +128,7 @@
     "doi": "10.48550/arXiv.2507.23021",
     "url": "https://www.scopus.com/inward/record.url?eid=2-s2.0-105017901641&partnerID=MN8TOARS",
     "pdf": null,
-    "citations": 18,
+    "citations": 20,
     "type": "other"
   },
   {
@@ -144,7 +144,7 @@
   },
   {
     "title": "On using AI for EEG-based BCI applications: problems, current challenges and future trends",
-    "authors": "Thomas Barbera, Jacopo Burger, Alessandro D’Amelio, Simone Zini, Simone Bianco, Raffaella Lanzarotti, Paolo Napoletano, Giuseppe Boccignone, José L. Contreras-Vidal",
+    "authors": "Thomas Barbera, Jacopo Burger, Alessandro D’Amelio, Simone Zini, Simone Bianco, Raffaella Lanzarotti, Paolo Napoletano, Giuseppe Boccignone, Jose Luis Contreras-Vidal",
     "venue": "Arxiv",
     "year": 2025,
     "doi": "10.48550/arXiv.2506.16168",
@@ -205,7 +205,7 @@
     "doi": "10.1007/978-3-031-73013-9_13",
     "url": "https://doi.org/10.1007/978-3-031-73013-9_13",
     "pdf": null,
-    "citations": 12,
+    "citations": 13,
     "type": "book-chapter"
   },
   {
@@ -304,7 +304,7 @@
     "doi": "10.1007/978-3-031-43153-1_20",
     "url": "https://www.scopus.com/inward/record.url?eid=2-s2.0-85173583929&partnerID=MN8TOARS",
     "pdf": null,
-    "citations": 13,
+    "citations": 14,
     "type": "book-chapter"
   },
   {
@@ -326,7 +326,7 @@
     "doi": "10.1145/3477314.3507094",
     "url": "https://www.scopus.com/inward/record.url?eid=2-s2.0-85130403225&partnerID=MN8TOARS",
     "pdf": null,
-    "citations": 25,
+    "citations": 28,
     "type": "proceedings-article"
   },
   {
@@ -337,7 +337,7 @@
     "doi": "10.1007/978-3-031-06430-2_16",
     "url": "https://www.scopus.com/inward/record.url?eid=2-s2.0-85130970317&partnerID=MN8TOARS",
     "pdf": null,
-    "citations": 28,
+    "citations": 29,
     "type": "book-chapter"
   },
   {
@@ -348,7 +348,7 @@
     "doi": "10.1007/978-3-031-06430-2_61",
     "url": "https://www.scopus.com/inward/record.url?eid=2-s2.0-85130867070&partnerID=MN8TOARS",
     "pdf": null,
-    "citations": 2,
+    "citations": 3,
     "type": "book-chapter"
   },
   {
@@ -392,7 +392,7 @@
     "doi": "10.1109/ACCESS.2020.3040936",
     "url": "https://www.scopus.com/inward/record.url?eid=2-s2.0-85097850588&partnerID=MN8TOARS",
     "pdf": "https://ieeexplore.ieee.org/ielx7/6287639/6514899/09272290.pdf",
-    "citations": 125,
+    "citations": 126,
     "type": "journal-article"
   },
   {
@@ -447,7 +447,7 @@
     "doi": "10.1109/ACCESS.2020.3021211",
     "url": "https://www.scopus.com/inward/record.url?eid=2-s2.0-85091272689&partnerID=MN8TOARS",
     "pdf": "https://ieeexplore.ieee.org/ielx7/6287639/8948470/09184838.pdf",
-    "citations": 19,
+    "citations": 20,
     "type": "journal-article"
   },
   {
@@ -513,7 +513,7 @@
     "doi": "10.1007/978-3-030-30642-7_12",
     "url": "https://doi.org/10.1007/978-3-030-30642-7_12",
     "pdf": null,
-    "citations": 1,
+    "citations": 0,
     "type": "book-chapter"
   },
   {
@@ -535,7 +535,7 @@
     "doi": "10.1007/978-3-030-04771-9_14",
     "url": "https://doi.org/10.1007/978-3-030-04771-9_14",
     "pdf": null,
-    "citations": 12,
+    "citations": 11,
     "type": "book-chapter"
   },
   {
@@ -546,7 +546,7 @@
     "doi": "10.1007/978-3-030-01449-0_25",
     "url": "https://www.scopus.com/inward/record.url?eid=2-s2.0-85054873030&partnerID=MN8TOARS",
     "pdf": null,
-    "citations": 16,
+    "citations": 14,
     "type": "book-chapter"
   },
   {
