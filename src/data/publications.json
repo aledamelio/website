@@ -183,7 +183,7 @@
     "doi": "10.1109/WACV61041.2025.00851",
     "url": "https://www.scopus.com/inward/record.url?eid=2-s2.0-105003630320&partnerID=MN8TOARS",
     "pdf": null,
-    "citations": 14,
+    "citations": 15,
     "type": "proceedings-article"
   },
   {
@@ -249,7 +249,7 @@
     "doi": "10.48550/arXiv.2410.23409",
     "url": "https://www.scopus.com/inward/record.url?eid=2-s2.0-85210501758&partnerID=MN8TOARS",
     "pdf": null,
-    "citations": 14,
+    "citations": 15,
     "type": "other"
   },
   {
@@ -265,7 +265,7 @@
   },
   {
     "title": "Trends, Applications, and Challenges in Human Attention Modelling",
-    "authors": "Giuseppe Cartella, Marcella Cornia, Vittorio Cuculo, Alessandro D'Amelio, Dario Zanca, Giuseppe Boccignone, Rita Cucchiara",
+    "authors": "Giuseppe Cartella, Marcella Cornia, Vittorio Cuculo, Alessandro D’Amelio, Dario Zanca, Giuseppe Boccignone, Rita Cucchiara",
     "venue": "Arxiv",
     "year": 2024,
     "doi": "10.48550/arXiv.2402.18673",
@@ -282,7 +282,7 @@
     "doi": "10.3390/s23073387",
     "url": "https://www.scopus.com/inward/record.url?eid=2-s2.0-85152311353&partnerID=MN8TOARS",
     "pdf": "https://www.mdpi.com/1424-8220/23/7/3387/pdf?version=1679563612",
-    "citations": 26,
+    "citations": 27,
     "type": "journal-article"
   },
   {
@@ -304,7 +304,7 @@
     "doi": "10.1007/978-3-031-43153-1_20",
     "url": "https://www.scopus.com/inward/record.url?eid=2-s2.0-85173583929&partnerID=MN8TOARS",
     "pdf": null,
-    "citations": 14,
+    "citations": 15,
     "type": "book-chapter"
   },
   {
@@ -315,7 +315,7 @@
     "doi": "10.3390/s23031262",
     "url": "https://www.scopus.com/inward/record.url?eid=2-s2.0-85147845451&partnerID=MN8TOARS",
     "pdf": "https://www.mdpi.com/1424-8220/23/3/1262/pdf?version=1675389294",
-    "citations": 15,
+    "citations": 16,
     "type": "journal-article"
   },
   {
@@ -359,7 +359,7 @@
     "doi": "10.7717/peerj-cs.929",
     "url": "https://www.scopus.com/inward/record.url?eid=2-s2.0-85130064496&partnerID=MN8TOARS",
     "pdf": null,
-    "citations": 93,
+    "citations": 94,
     "type": "journal-article"
   },
   {
@@ -392,7 +392,7 @@
     "doi": "10.1109/ACCESS.2020.3040936",
     "url": "https://www.scopus.com/inward/record.url?eid=2-s2.0-85097850588&partnerID=MN8TOARS",
     "pdf": "https://ieeexplore.ieee.org/ielx7/6287639/6514899/09272290.pdf",
-    "citations": 126,
+    "citations": 128,
     "type": "journal-article"
   },
   {
@@ -403,7 +403,7 @@
     "doi": "10.1007/978-3-030-54994-7_15",
     "url": "https://www.scopus.com/inward/record.url?eid=2-s2.0-85089722040&partnerID=MN8TOARS",
     "pdf": null,
-    "citations": 36,
+    "citations": 35,
     "type": "book-chapter"
   },
   {
@@ -436,7 +436,7 @@
     "doi": "10.3390/app10114002",
     "url": "https://doi.org/10.3390/app10114002",
     "pdf": "https://www.mdpi.com/2076-3417/10/11/4002/pdf?version=1591702481",
-    "citations": 34,
+    "citations": 33,
     "type": "journal-article"
   },
   {
@@ -491,7 +491,7 @@
     "doi": "10.3390/s19010146",
     "url": "http://www.mdpi.com/1424-8220/19/1/146",
     "pdf": "https://www.mdpi.com/1424-8220/19/1/146/pdf?version=1546516198",
-    "citations": 27,
+    "citations": 28,
     "type": "journal-article"
   },
   {
