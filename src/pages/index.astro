@@ -6,10 +6,12 @@ import selected from '../data/selected.json';
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const navUrl = (p: string) => `${base}${p.startsWith('/') ? p : `/${p}`}`;
 
-const selectedBold = (selected as any[]).map(p => ({
-  ...p,
-  authorsHtml: p.authors.replace(/D[’']Amelio/g, "<strong>D'Amelio</strong>"),
-}));
+const selectedBold = [...selected]
+  .sort((a, b) => b.year - a.year || b.month - a.month)
+  .map(p => ({
+    ...p,
+    authorsHtml: p.authors.replace(/D[’']Amelio/g, "<strong>D'Amelio</strong>"),
+  }));
 
 const news = (await getCollection('news')).sort((a,b) => b.data.date.valueOf() - a.data.date.valueOf());
 const latestNews = news.slice(0, 5);
@@ -96,7 +98,7 @@ const fmt = (d: Date) => `${d.getDate()}${ord(d.getDate())} ${MONTHS[d.getMonth(
       <a href={navUrl('/publications')} style="font-size:0.9rem;font-weight:600">All publications →</a>
     </div>
     <div class="card">
-      {selectedBold.map((p:any) => (
+      {selectedBold.map(p => (
         <div class="pub">
           <div class="pub-title">
             {p.url || p.doi ? <a href={p.doi ? `https://doi.org/${p.doi}` : p.url} target="_blank" rel="noopener">{p.title}</a> : p.title}

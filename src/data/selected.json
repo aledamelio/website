@@ -1,9 +1,20 @@
 [
   {
+    "title": "The Neural Race Model",
+    "authors": "Ghezzi, O., D'Amelio, A., Cuculo, V., Cucchiara, R., & Boccignone, G.",
+    "venue": "Conference on Neural Information Processing Systems (NeurIPS), Spotlight",
+    "year": 2026,
+    "month": 12,
+    "url": "https://openreview.net/pdf?id=U280pm3mcR",
+    "short": "NeurIPS",
+    "type": "conference"
+  },
+  {
     "title": "Eyegent: Visual Attention Orchestration on Concepts",
     "authors": "D'Amelio, A., Patania, S., Annese, L., & Boccignone, G.",
     "venue": "International Journal of Computer Vision, 134(11), Article 493",
     "year": 2026,
+    "month": 10,
     "volume": "134",
     "number": "11",
     "pages": "493",
@@ -14,41 +25,12 @@
     "type": "journal-article"
   },
   {
-    "title": "TPP-Gaze: Modelling Gaze Dynamics in Space and Time with Neural Temporal Point Processes",
-    "authors": "D'Amelio, A., Cartella, G., Cuculo, V., Lucchi, M., Cornia, M., Cucchiara, R., & Boccignone, G.",
-    "venue": "Winter Conference on Applications of Computer Vision (WACV)",
-    "year": 2025,
-    "doi": "10.1109/WACV61041.2025.00851",
-    "url": null,
-    "short": "WACV",
-    "type": "conference"
-  },
-  {
-    "title": "Modeling Human Gaze Behavior with Diffusion Models for Unified Scanpath Prediction",
-    "authors": "Cartella, G., Cuculo, V., D'Amelio, A., Cornia, M., Boccignone, G., & Cucchiara, R.",
-    "venue": "IEEE/CVF International Conference on Computer Vision (ICCV)",
-    "year": 2025,
-    "doi": "10.48550/arXiv.2507.23021",
-    "url": null,
-    "short": "ICCV",
-    "type": "conference"
-  },
-  {
-    "title": "CliffPhys: Camera-Based Respiratory Measurement Using Clifford Neural Networks",
-    "authors": "Ghezzi, O., Boccignone, G., Grossi, G., Lanzarotti, R., & D'Amelio, A.",
-    "venue": "European Conference on Computer Vision (ECCV)",
-    "year": 2024,
-    "doi": "10.1007/978-3-031-73013-9_13",
-    "url": null,
-    "short": "ECCV",
-    "type": "conference"
-  },
-  {
     "title": "Remote Respiration Measurement with RGB Cameras: A Review and Benchmark",
     "authors": "Boccignone, G., Cuculo, V., D'Amelio, A., Grossi, G., Lanzarotti, R., & Patania, S.",
     "venue": "ACM Computing Surveys",
     "short": "CSUR",
     "year": 2025,
+    "month": 11,
     "doi": "10.1145/3771763",
     "url": "https://doi.org/10.1145/3771763",
     "pdf": "https://dl.acm.org/doi/pdf/10.1145/3771763",
@@ -56,10 +38,44 @@
     "type": "journal-article"
   },
   {
+    "title": "Modeling Human Gaze Behavior with Diffusion Models for Unified Scanpath Prediction",
+    "authors": "Cartella, G., Cuculo, V., D'Amelio, A., Cornia, M., Boccignone, G., & Cucchiara, R.",
+    "venue": "IEEE/CVF International Conference on Computer Vision (ICCV)",
+    "year": 2025,
+    "month": 10,
+    "doi": "10.48550/arXiv.2507.23021",
+    "url": null,
+    "short": "ICCV",
+    "type": "conference"
+  },
+  {
+    "title": "TPP-Gaze: Modelling Gaze Dynamics in Space and Time with Neural Temporal Point Processes",
+    "authors": "D'Amelio, A., Cartella, G., Cuculo, V., Lucchi, M., Cornia, M., Cucchiara, R., & Boccignone, G.",
+    "venue": "Winter Conference on Applications of Computer Vision (WACV)",
+    "year": 2025,
+    "month": 2,
+    "doi": "10.1109/WACV61041.2025.00851",
+    "url": null,
+    "short": "WACV",
+    "type": "conference"
+  },
+  {
+    "title": "CliffPhys: Camera-Based Respiratory Measurement Using Clifford Neural Networks",
+    "authors": "Ghezzi, O., Boccignone, G., Grossi, G., Lanzarotti, R., & D'Amelio, A.",
+    "venue": "European Conference on Computer Vision (ECCV)",
+    "year": 2024,
+    "month": 9,
+    "doi": "10.1007/978-3-031-73013-9_13",
+    "url": null,
+    "short": "ECCV",
+    "type": "conference"
+  },
+  {
     "title": "Trends, Applications, and Challenges in Human Attention Modelling",
     "authors": "Cartella, G., Cornia, M., Cuculo, V., D'Amelio, A., Zanca, D., Boccignone, G., & Cucchiara, R.",
     "venue": "International Joint Conference on Artificial Intelligence (IJCAI)",
     "year": 2024,
+    "month": 8,
     "doi": "10.24963/ijcai.2024/882",
     "url": null,
     "short": "IJCAI",
