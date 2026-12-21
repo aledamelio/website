@@ -17,7 +17,7 @@
     "year": 2026,
     "doi": "10.1016/j.chbr.2026.101457",
     "url": "https://doi.org/10.1016/j.chbr.2026.101457",
-    "pdf": null,
+    "pdf": "https://www.sciencedirect.com/science/article/pii/S2451958826005312/pdf",
     "citations": 0,
     "type": "journal-article"
   },
@@ -128,7 +128,7 @@
     "doi": "10.48550/arXiv.2507.23021",
     "url": "https://www.scopus.com/inward/record.url?eid=2-s2.0-105017901641&partnerID=MN8TOARS",
     "pdf": null,
-    "citations": 23,
+    "citations": 24,
     "type": "other"
   },
   {
@@ -139,7 +139,7 @@
     "doi": "10.1080/10447318.2025.2561185",
     "url": "https://doi.org/10.1080/10447318.2025.2561185",
     "pdf": null,
-    "citations": 18,
+    "citations": 20,
     "type": "journal-article"
   },
   {
@@ -150,7 +150,7 @@
     "doi": "10.48550/arXiv.2506.16168",
     "url": "https://www.scopus.com/inward/record.url?eid=2-s2.0-105009936970&partnerID=MN8TOARS",
     "pdf": null,
-    "citations": 18,
+    "citations": 20,
     "type": "other"
   },
   {
@@ -216,7 +216,7 @@
     "doi": "10.1109/TETC.2024.3374581",
     "url": "https://www.scopus.com/inward/record.url?eid=2-s2.0-85188939101&partnerID=MN8TOARS",
     "pdf": "https://ieeexplore.ieee.org/ielx7/6245516/10474150/10474156.pdf",
-    "citations": 0,
+    "citations": 1,
     "type": "journal-article"
   },
   {
@@ -271,7 +271,7 @@
     "doi": "10.48550/arXiv.2402.18673",
     "url": "https://www.scopus.com/inward/record.url?eid=2-s2.0-85194013356&partnerID=MN8TOARS",
     "pdf": "https://www.ijcai.org/proceedings/2024/0882.pdf",
-    "citations": 31,
+    "citations": 33,
     "type": "other"
   },
   {
@@ -315,7 +315,7 @@
     "doi": "10.3390/s23031262",
     "url": "https://www.scopus.com/inward/record.url?eid=2-s2.0-85147845451&partnerID=MN8TOARS",
     "pdf": "https://www.mdpi.com/1424-8220/23/3/1262/pdf?version=1675389294",
-    "citations": 17,
+    "citations": 18,
     "type": "journal-article"
   },
   {
@@ -392,7 +392,7 @@
     "doi": "10.1109/ACCESS.2020.3040936",
     "url": "https://www.scopus.com/inward/record.url?eid=2-s2.0-85097850588&partnerID=MN8TOARS",
     "pdf": "https://ieeexplore.ieee.org/ielx7/6287639/6514899/09272290.pdf",
-    "citations": 128,
+    "citations": 129,
     "type": "journal-article"
   },
   {
@@ -458,7 +458,7 @@
     "doi": "10.1007/978-3-030-11012-3_27",
     "url": "https://doi.org/10.1007/978-3-030-11012-3_27",
     "pdf": null,
-    "citations": 12,
+    "citations": 13,
     "type": "book-chapter"
   },
   {
